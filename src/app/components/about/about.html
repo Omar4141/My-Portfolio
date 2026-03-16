@@ -1,0 +1,126 @@
+<section id="about" #aboutSection class="py-24 px-6 bg-white text-slate-900">
+  <div class="max-w-6xl mx-auto">
+    <h2
+      class="text-3xl md:text-4xl font-bold text-slate-900 mb-3 text-center about-fade-up"
+      data-about-title
+    >
+      About Me
+    </h2>
+    <div class="w-20 h-1 bg-cyan-500 mx-auto mb-12 rounded-full"></div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+      <!-- Profile illustration card -->
+      <div class="flex justify-center about-fade-up" data-about-avatar>
+        <div
+          class="relative w-[22rem] h-[22rem] md:w-[32rem] md:h-[32rem] rounded-full overflow-hidden shadow-xl border-4 border-white transition-transform duration-300 hover:scale-105"
+        >
+          <img
+            src="/coding.png"
+            alt="Developer coding illustration"
+            class="w-[85%] h-[85%] mx-auto object-contain object-bottom avatar-float"
+          />
+        </div>
+      </div>
+
+      <!-- Text + stats -->
+      <div class="space-y-6">
+        <div>
+          <h3
+            class="text-2xl md:text-3xl font-bold text-slate-900 mb-3 about-fade-up"
+            data-about-heading
+          >
+            Front-end Developer & UI Enthusiast
+          </h3>
+          <p
+            class="text-slate-600 leading-relaxed about-fade-up"
+            data-about-paragraph
+          >
+            {{ aboutText }}
+          </p>
+        </div>
+
+        <div class="grid grid-cols-2 gap-4">
+          <div
+            class="relative overflow-hidden bg-blue-900 border border-white/10 rounded-xl p-5 text-white shadow-md transition-all duration-300 hover:shadow-xl hover:-translate-y-1 about-fade-up"
+            data-about-card
+          >
+            <!-- Subtle cyan wave background -->
+            <div
+              aria-hidden="true"
+              class="pointer-events-none absolute inset-x-0 bottom-0 h-10 text-cyan-200/30"
+            >
+              <svg
+                 src="/omar-1.jpeg"
+                viewBox="0 0 1440 320"
+                preserveAspectRatio="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  fill="currentColor"
+                  d="M0,256L60,245.3C120,235,240,213,360,213.3C480,213,600,235,720,234.7C840,235,960,213,1080,192C1200,171,1320,149,1380,138.7L1440,128L1440,320L1380,320C1320,320,1200,320,1080,320C960,320,840,320,720,320C600,320,480,320,360,320C240,320,120,320,60,320L0,320Z"
+                />
+              </svg>
+            </div>
+
+            <div class="relative z-10 flex items-center gap-4">
+              <div class="w-10 h-10 rounded-lg bg-cyan-500/20 flex items-center justify-center">
+                <svg class="w-5 h-5 text-cyan-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c1.657 0 3-1.343 3-3S13.657 2 12 2 9 3.343 9 5s1.343 3 3 3zm0 2c-2.5 0-7 1.25-7 3.75V18h14v-4.25C19 11.25 14.5 10 12 10z" />
+                </svg>
+              </div>
+              <div>
+                <p class="text-xs uppercase tracking-wide text-slate-300">Years Experience</p>
+                <p class="text-xl font-bold text-cyan-400">2+</p>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="bg-blue-900 border border-white/10 rounded-xl p-5 flex items-center gap-4 text-white shadow-md transition-all duration-300 hover:shadow-xl hover:-translate-y-1 about-fade-up"
+            data-about-card
+          >
+            <div class="w-10 h-10 rounded-lg bg-cyan-500/20 flex items-center justify-center">
+              <svg class="w-5 h-5 text-cyan-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m4 1a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+            </div>
+            <div>
+              <p class="text-xs uppercase tracking-wide text-slate-300">Projects Completed</p>
+              <p class="text-xl font-bold text-cyan-400">5+</p>
+            </div>
+          </div>
+
+          <div
+            class="bg-blue-900 border border-white/10 rounded-xl p-5 flex items-center gap-4 text-white shadow-md transition-all duration-300 hover:shadow-xl hover:-translate-y-1 about-fade-up"
+            data-about-card
+          >
+            <div class="w-10 h-10 rounded-lg bg-cyan-500/20 flex items-center justify-center">
+              <svg class="w-5 h-5 text-cyan-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+              </svg>
+            </div>
+            <div>
+              <p class="text-xs uppercase tracking-wide text-slate-300">Happy Clients</p>
+              <p class="text-xl font-bold text-cyan-400">3+</p>
+            </div>
+          </div>
+
+          <div
+            class="bg-blue-900 border border-white/10 rounded-xl p-5 flex items-center gap-4 text-white shadow-md transition-all duration-300 hover:shadow-xl hover:-translate-y-1 about-fade-up"
+            data-about-card
+          >
+            <div class="w-10 h-10 rounded-lg bg-cyan-500/20 flex items-center justify-center">
+              <svg class="w-5 h-5 text-cyan-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4" />
+              </svg>
+            </div>
+            <div>
+              <p class="text-xs uppercase tracking-wide text-slate-300">Open Source</p>
+              <p class="text-xl font-bold text-cyan-400">5+</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
